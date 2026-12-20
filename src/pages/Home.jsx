@@ -59,7 +59,7 @@ function Home() {
 
       <section className="section section--dark">
         <h2>Find us tonight</h2>
-        <p>Makati City &middot; Open daily 5:00 PM – 1:00 AM</p>
+        <p>Poblacion, Makati &middot; Open daily 5:00 PM – 1:00 AM</p>
         <div className="hero__actions">
           <a href="tel:+639608514003" className="btn btn--primary">
             Call to reserve: +63 960 851 4003

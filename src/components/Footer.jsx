@@ -7,7 +7,15 @@ function Footer() {
           <p>Craft cocktails &amp; comfort food in the heart of Manila.</p>
         </div>
         <div>
-          <p>123 Jupiter St, Makati City, Metro Manila</p>
+          <p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Matheus+Building+5644+Don+Pedro+Poblacion+Makati+1210"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Matheus Building, 5644 Don Pedro, Poblacion, Makati, 1210 Metro Manila, Philippines
+            </a>
+          </p>
           <p>Open daily 5:00 PM – 1:00 AM</p>
           <p>
             <a href="tel:+639608514003">+63 960 851 4003</a>
