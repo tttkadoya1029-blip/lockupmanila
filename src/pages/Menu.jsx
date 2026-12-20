@@ -21,7 +21,11 @@ const sections = [
       { name: 'Deep Fried Prawn', price: '385php' },
       { name: 'Grilled Squid', price: '520php' },
       { name: 'Grilled Shrimp', price: '600php' },
-      { name: "Prisoner's Feast (Assorted Platter)", price: '777php' },
+      {
+        name: "Prisoner's Feast (Assorted Platter)",
+        price: '999php',
+        desc: 'French Fries, Calamares, Deep Fried Prawn, Russian Roulette Cheese Sticks, Karaage',
+      },
     ],
   },
   {
