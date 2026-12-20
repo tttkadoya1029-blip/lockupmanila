@@ -9,7 +9,7 @@ function Footer() {
         <div>
           <p>
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Matheus+Building+5644+Don+Pedro+Poblacion+Makati+1210"
+              href="https://maps.app.goo.gl/FxbqMYvcDTqCZnS47"
               target="_blank"
               rel="noreferrer"
             >
