@@ -8,7 +8,7 @@ function Footer() {
         </div>
         <div>
           <p>123 Jupiter St, Makati City, Metro Manila</p>
-          <p>Open daily 5:00 PM – 2:00 AM</p>
+          <p>Open daily 5:00 PM – 1:00 AM</p>
           <p>
             <a href="tel:+639608514003">+63 960 851 4003</a>
           </p>
