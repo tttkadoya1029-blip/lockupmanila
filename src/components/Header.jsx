@@ -5,7 +5,6 @@ const links = [
   { to: '/menu', label: 'Menu' },
   { to: '/about', label: 'About' },
   { to: '/gallery', label: 'Gallery' },
-  { to: '/contact', label: 'Reservations' },
 ]
 
 function Header() {
@@ -26,6 +25,9 @@ function Header() {
               {link.label}
             </NavLink>
           ))}
+          <a href="tel:+639608514003" className="btn btn--primary btn--small">
+            Reserve
+          </a>
           <span className="nav__social">
             <a
               href="https://www.instagram.com/lockupmanila/"

@@ -15,9 +15,9 @@ function Home() {
             serves up a comfort-food menu built for late nights with friends.
           </p>
           <div className="hero__actions">
-            <Link to="/contact" className="btn btn--primary">
+            <a href="tel:+639608514003" className="btn btn--primary">
               Reserve a table
-            </Link>
+            </a>
             <Link to="/menu" className="btn btn--ghost">
               View menu
             </Link>
@@ -61,9 +61,9 @@ function Home() {
         <h2>Find us tonight</h2>
         <p>Makati City &middot; Open daily for dinner &amp; drinks</p>
         <div className="hero__actions">
-          <Link to="/contact" className="btn btn--primary">
-            Book a table
-          </Link>
+          <a href="tel:+639608514003" className="btn btn--primary">
+            Call to reserve: +63 960 851 4003
+          </a>
           <a
             href="https://www.instagram.com/lockupmanila/"
             target="_blank"

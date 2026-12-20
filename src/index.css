@@ -119,6 +119,11 @@ main {
   transition: color 0.2s ease;
 }
 
+.btn.btn--small {
+  padding: 0.45rem 1rem;
+  font-size: 0.8rem;
+}
+
 .nav__link:hover,
 .nav__link--active {
   color: var(--gold);
