@@ -4,11 +4,16 @@ function About() {
       <p className="eyebrow">Our Story</p>
       <h1>About Lockup Manila</h1>
       <p className="lead">
-        Lockup Manila opened its unmarked door in 2022 with a simple idea: the best nights
-        happen behind closed doors. Our bar team blends classic technique with Filipino
-        flavors, while our kitchen reimagines late-night comfort food for the city that
-        never sleeps.
+        Lockup Manila opened its unmarked door with a simple idea: the best nights
+        happen behind closed doors. Step past the heavy prison gate and you&apos;ll find a
+        full &quot;correctional&quot; theme — staff in prisoner and officer uniforms, cell-block
+        corridors, and a bar built into the vault. Our team blends classic cocktail
+        technique with Filipino flavors, while our kitchen reimagines late-night comfort
+        food for the city that never sleeps.
       </p>
+      <div className="about__photo">
+        <img src="/images/gallery-09.jpg" alt="Lockup Manila interior" loading="lazy" />
+      </div>
       <div className="grid grid--3">
         <div className="card">
           <h3>Est. 2022</h3>

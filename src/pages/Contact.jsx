@@ -22,6 +22,18 @@ function Contact() {
           <p>+63 2 8123 4567</p>
           <p>hello@lockupmanila.com</p>
           <p>Open daily 5:00 PM – 2:00 AM</p>
+          <p className="footer__social-label" style={{ marginTop: '1.5rem' }}>
+            Follow us
+          </p>
+          <p>
+            <a href="https://www.instagram.com/lockupmanila/" target="_blank" rel="noreferrer">
+              Instagram
+            </a>{' '}
+            &middot;{' '}
+            <a href="https://www.facebook.com/profile.php?id=61597526023025" target="_blank" rel="noreferrer">
+              Facebook
+            </a>
+          </p>
         </div>
         <form className="form" onSubmit={handleSubmit}>
           <label>

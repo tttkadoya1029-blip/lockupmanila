@@ -12,6 +12,17 @@ function Footer() {
           <p>+63 2 8123 4567</p>
         </div>
         <div>
+          <p className="footer__social-label">Follow us</p>
+          <p>
+            <a href="https://www.instagram.com/lockupmanila/" target="_blank" rel="noreferrer">
+              Instagram
+            </a>
+          </p>
+          <p>
+            <a href="https://www.facebook.com/profile.php?id=61597526023025" target="_blank" rel="noreferrer">
+              Facebook
+            </a>
+          </p>
           <p>&copy; {new Date().getFullYear()} Lockup Manila. All rights reserved.</p>
         </div>
       </div>

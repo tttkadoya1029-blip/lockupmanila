@@ -26,6 +26,24 @@ function Header() {
               {link.label}
             </NavLink>
           ))}
+          <span className="nav__social">
+            <a
+              href="https://www.instagram.com/lockupmanila/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram"
+            >
+              IG
+            </a>
+            <a
+              href="https://www.facebook.com/profile.php?id=61597526023025"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Facebook"
+            >
+              FB
+            </a>
+          </span>
         </nav>
       </div>
     </header>
