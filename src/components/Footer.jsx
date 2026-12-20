@@ -3,7 +3,7 @@ function Footer() {
     <footer className="site-footer">
       <div className="site-footer__inner">
         <div>
-          <p className="brand brand--footer">LOCKUP MANILA</p>
+          <img src="/logo.png" alt="Lock-Up Manila" className="brand__logo brand__logo--footer" width="96" height="96" />
           <p>Craft cocktails &amp; comfort food in the heart of Manila.</p>
         </div>
         <div>

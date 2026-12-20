@@ -12,8 +12,8 @@ function Header() {
   return (
     <header className="site-header">
       <div className="site-header__inner">
-        <NavLink to="/" className="brand">
-          LOCKUP <span>MANILA</span>
+        <NavLink to="/" className="brand" aria-label="Lock-Up Manila home">
+          <img src="/logo.png" alt="Lock-Up Manila" className="brand__logo" width="64" height="64" />
         </NavLink>
         <nav className="nav">
           {links.map((link) => (
