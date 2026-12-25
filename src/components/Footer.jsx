@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 function Footer() {
   return (
     <footer className="site-footer">
@@ -5,6 +7,9 @@ function Footer() {
         <div>
           <img src="/logo.png" alt="Lock-Up Manila" className="brand__logo brand__logo--footer" width="96" height="96" />
           <p>Craft cocktails &amp; comfort food in the heart of Manila.</p>
+          <p>
+            <Link to="/about">About Lockup Manila</Link>
+          </p>
         </div>
         <div>
           <p>
@@ -16,7 +21,7 @@ function Footer() {
               Matheus Building, 5644 Don Pedro, Poblacion, Makati, 1210 Metro Manila, Philippines
             </a>
           </p>
-          <p>Open daily 5:00 PM – 1:00 AM</p>
+          <p>Open daily 6:00 PM – 2:00 AM</p>
           <p>
             <a href="tel:+639608514003">+63 960 851 4003</a>
           </p>

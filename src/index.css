@@ -792,11 +792,18 @@ h2 {
   }
 
   .nav {
-    gap: 0.9rem;
+    gap: clamp(0.5rem, 3vw, 0.9rem);
   }
 
-  .nav__social,
-  .nav__link[href='/'] {
+  .nav__link {
+    font-size: 0.95rem;
+  }
+
+  .nav .btn.btn--small {
+    padding: 0.45rem 0.6rem;
+  }
+
+  .nav__social {
     display: none;
   }
 
@@ -827,4 +834,15 @@ h2 {
   .lineup__wall .lineup__cells {
     aspect-ratio: 5 / 6;
   }
+}
+
+/* ---------- Map ---------- */
+.map__frame {
+  display: block;
+  width: 100%;
+  height: min(60vh, 560px);
+  min-height: 340px;
+  margin: 2.5rem 0 1.5rem;
+  border: 6px solid #fff;
+  background: var(--card);
 }
