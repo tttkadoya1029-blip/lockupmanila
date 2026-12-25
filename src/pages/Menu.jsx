@@ -253,8 +253,7 @@ function Menu() {
 
   return (
     <section className="section">
-      <p className="eyebrow">Grand Menu</p>
-      <h1>Cocktails &amp; Comfort Food</h1>
+      <h1>Grand Menu</h1>
       <p className="lead">
         A full lineup straight from our Grand Menu — Filipino comfort food, Japanese-style
         bites, hearty platters, and a cocktail list built for a long night in. Tap a page to

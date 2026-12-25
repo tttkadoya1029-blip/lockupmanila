@@ -1,7 +1,6 @@
 function About() {
   return (
     <section className="section">
-      <p className="eyebrow">Our Story</p>
       <h1>About Lockup Manila</h1>
       <p className="lead">
         Lockup Manila opened its unmarked door with a simple idea: the best nights

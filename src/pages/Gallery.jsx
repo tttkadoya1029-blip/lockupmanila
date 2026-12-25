@@ -3,7 +3,6 @@ const images = Array.from({ length: 17 }, (_, i) => `/images/gallery-${String(i 
 function Gallery() {
   return (
     <section className="section">
-      <p className="eyebrow">Gallery</p>
       <h1>Inside Lockup</h1>
       <p className="lead">
         A look at the bar, the food, and the nights at Lockup Manila. Follow{' '}
