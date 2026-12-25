@@ -1,16 +1,20 @@
 import { Link } from 'react-router-dom'
 
 const lineup = [
-  { src: '/images/gallery-04.jpg', alt: 'Bartender in an officer uniform behind the bar', ratio: '3 / 4.3' },
-  { src: '/images/gallery-10.jpg', alt: 'Host in a striped prisoner uniform at the front desk', ratio: '3 / 3.6' },
-  { src: '/images/gallery-02.jpg', alt: 'Two officers at the mugshot wall', ratio: '3 / 4' },
-  { src: '/images/gallery-15.jpg', alt: 'Kitchen crew in orange prisoner shirts', ratio: '3 / 3.8' },
+  { name: 'mugshot', alt: 'Orange prisoner uniforms hung from handcuffs on the mugshot wall' },
+  { name: 'desk', alt: 'Front desk with a striped-uniform prisoner, wall phones and a wanted poster' },
+  { name: 'bar', alt: 'Officer behind the bar with test tubes and bottles' },
+  { name: 'rack', alt: 'Lock-Up Manila T-shirts above the gun rack display' },
+  { name: 'kitchen', alt: 'Kitchen crew in orange prisoner shirts' },
+  { name: 'cells', alt: 'Two officers in the red-lit cell block corridor' },
 ]
 
 const heightMarks = [
-  { label: '6', top: '4%' },
-  { label: '5', top: '36%' },
-  { label: '4', top: '68%' },
+  { label: '6', top: '1.5%' },
+  { label: '5', top: '21%' },
+  { label: '4', top: '40.5%' },
+  { label: '3', top: '60%' },
+  { label: '2', top: '79.5%' },
 ]
 
 function HazardIcon() {
@@ -71,7 +75,13 @@ function Home() {
               </span>
             ))}
             {lineup.map((p) => (
-              <img key={p.src} src={p.src} alt={p.alt} style={{ aspectRatio: p.ratio }} loading="lazy" />
+              <img
+                key={p.name}
+                className={`lineup__${p.name}`}
+                src={`/images/inside-${p.name}.jpg`}
+                alt={p.alt}
+                loading="lazy"
+              />
             ))}
           </div>
           <Link to="/gallery" className="btn btn--ghost">

@@ -707,9 +707,8 @@ h2 {
 .lineup__wall {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: 1.25rem;
-  align-items: end;
   margin: 2.5rem 0 2.5rem;
   padding: 3.5rem 0 0 3.5rem;
   border-bottom: 6px solid var(--concrete);
@@ -732,7 +731,26 @@ h2 {
   width: 100%;
   object-fit: cover;
   border: 6px solid #fff;
-  border-bottom: 0;
+  grid-column: span 4;
+  aspect-ratio: 3 / 4;
+}
+
+.lineup__wall .lineup__mugshot {
+  grid-column: span 5;
+}
+
+/* takes its height from the mugshot photo beside it */
+.lineup__wall .lineup__desk {
+  grid-column: span 7;
+  aspect-ratio: auto;
+  height: 0;
+  min-height: 100%;
+}
+
+.lineup__wall .lineup__cells {
+  grid-column: 1 / -1;
+  aspect-ratio: 3 / 2;
+  object-position: 50% 86%;
 }
 
 .find {
@@ -792,7 +810,21 @@ h2 {
     aspect-ratio: 4 / 5;
   }
 
-  .lineup__wall img {
-    border-bottom: 6px solid #fff;
+  .lineup__wall .lineup__mugshot,
+  .lineup__wall .lineup__desk,
+  .lineup__wall .lineup__kitchen {
+    grid-column: 1 / -1;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 1.07;
+  }
+
+  .lineup__wall .lineup__bar,
+  .lineup__wall .lineup__rack {
+    grid-column: span 1;
+  }
+
+  .lineup__wall .lineup__cells {
+    aspect-ratio: 5 / 6;
   }
 }
