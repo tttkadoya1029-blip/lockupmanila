@@ -747,6 +747,11 @@ h2 {
   min-height: 100%;
 }
 
+/* phones only: takes the rack's place next to the bar */
+.lineup__wall .lineup__reception {
+  display: none;
+}
+
 .lineup__wall .lineup__cells {
   grid-column: 1 / -1;
   aspect-ratio: 3 / 2;
@@ -826,9 +831,14 @@ h2 {
     aspect-ratio: 1.07;
   }
 
-  .lineup__wall .lineup__bar,
-  .lineup__wall .lineup__rack {
+  .lineup__wall .lineup__reception,
+  .lineup__wall .lineup__bar {
+    display: block;
     grid-column: span 1;
+  }
+
+  .lineup__wall .lineup__rack {
+    display: none;
   }
 
   .lineup__wall .lineup__cells {
