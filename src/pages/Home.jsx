@@ -3,10 +3,8 @@ import { Link } from 'react-router-dom'
 const lineup = [
   { name: 'steak', alt: 'Sliced beef steak with pasta and garlic on a hot iron plate' },
   { name: 'cocktails', alt: "Warden's Experiment: colorful cocktails in a rack of test tubes" },
-  // phones show reception beside the bar; wider screens show the rack instead (see index.css)
   { name: 'reception', alt: 'Receptionist in a striped prisoner uniform at the front desk' },
   { name: 'bar', alt: 'Officer behind the bar with test tubes and bottles' },
-  { name: 'rack', alt: 'Lock-Up Manila T-shirts above the gun rack display' },
   { name: 'kitchen', alt: 'Kitchen crew in orange prisoner shirts' },
   { name: 'cells', alt: 'Two officers in the red-lit cell block corridor' },
 ]
