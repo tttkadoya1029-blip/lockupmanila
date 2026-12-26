@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 const lineup = [
-  { name: 'plate', alt: "Prisoner's Plate served on a steel prison tray with steak, fries, calamares and rice" },
+  { name: 'steak', alt: 'Sliced beef steak with pasta and garlic on a hot iron plate' },
   { name: 'cocktails', alt: "Warden's Experiment: colorful cocktails in a rack of test tubes" },
   { name: 'bar', alt: 'Officer behind the bar with test tubes and bottles' },
   { name: 'rack', alt: 'Lock-Up Manila T-shirts above the gun rack display' },

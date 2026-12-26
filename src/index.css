@@ -735,11 +735,11 @@ h2 {
   aspect-ratio: 3 / 4;
 }
 
-.lineup__wall .lineup__plate {
+.lineup__wall .lineup__steak {
   grid-column: span 5;
 }
 
-/* takes its height from the plate photo beside it */
+/* takes its height from the steak photo beside it */
 .lineup__wall .lineup__cocktails {
   grid-column: span 7;
   aspect-ratio: auto;
@@ -817,7 +817,7 @@ h2 {
     aspect-ratio: 4 / 5;
   }
 
-  .lineup__wall .lineup__plate,
+  .lineup__wall .lineup__steak,
   .lineup__wall .lineup__cocktails,
   .lineup__wall .lineup__kitchen {
     grid-column: 1 / -1;
