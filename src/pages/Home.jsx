@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 
 const lineup = [
-  { name: 'mugshot', alt: 'Orange prisoner uniforms hung from handcuffs on the mugshot wall' },
-  { name: 'desk', alt: 'Front desk with a striped-uniform prisoner, wall phones and a wanted poster' },
+  { name: 'plate', alt: "Prisoner's Plate served on a steel prison tray with steak, fries, calamares and rice" },
+  { name: 'cocktails', alt: "Warden's Experiment: colorful cocktails in a rack of test tubes" },
   { name: 'bar', alt: 'Officer behind the bar with test tubes and bottles' },
   { name: 'rack', alt: 'Lock-Up Manila T-shirts above the gun rack display' },
   { name: 'kitchen', alt: 'Kitchen crew in orange prisoner shirts' },

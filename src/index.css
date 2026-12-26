@@ -735,12 +735,12 @@ h2 {
   aspect-ratio: 3 / 4;
 }
 
-.lineup__wall .lineup__mugshot {
+.lineup__wall .lineup__plate {
   grid-column: span 5;
 }
 
-/* takes its height from the mugshot photo beside it */
-.lineup__wall .lineup__desk {
+/* takes its height from the plate photo beside it */
+.lineup__wall .lineup__cocktails {
   grid-column: span 7;
   aspect-ratio: auto;
   height: 0;
@@ -817,8 +817,8 @@ h2 {
     aspect-ratio: 4 / 5;
   }
 
-  .lineup__wall .lineup__mugshot,
-  .lineup__wall .lineup__desk,
+  .lineup__wall .lineup__plate,
+  .lineup__wall .lineup__cocktails,
   .lineup__wall .lineup__kitchen {
     grid-column: 1 / -1;
     height: auto;
