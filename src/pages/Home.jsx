@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 
 const lineup = [
   { name: 'steak', alt: 'Sliced beef steak with pasta and garlic on a hot iron plate' },
-  { name: 'cocktails', alt: "Test tube cocktails in a wooden rack beside a beaker of ice and a flask of blue liquid" },
+  { name: 'cocktails', ext: 'webp', alt: "Test tube cocktails in a wooden rack beside a beaker of ice and a flask of blue liquid" },
   { name: 'reception', alt: 'Receptionist in a striped prisoner uniform at the front desk' },
   { name: 'bar', alt: 'Officer behind the bar with test tubes and bottles' },
   { name: 'kitchen', alt: 'Kitchen crew in orange prisoner shirts' },
@@ -78,7 +78,7 @@ function Home() {
               <img
                 key={p.name}
                 className={`lineup__${p.name}`}
-                src={`/images/inside-${p.name}.jpg`}
+                src={`/images/inside-${p.name}.${p.ext ?? 'jpg'}`}
                 alt={p.alt}
                 loading="lazy"
               />
